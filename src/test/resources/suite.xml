@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<suite name="DailyFinace API Automation">
+    <test name="API running">
+        <classes>
+            <class name="testrunner.UserTestRunner"></class>
+        </classes>
+    </test>
+</suite>
