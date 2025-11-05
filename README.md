@@ -33,10 +33,10 @@ The following API functionalities were tested and validated:
 ## Attachments: 🗺️
 
 ### Postman documentation: 📃
-Visit to see postman collection:
+Visit to see postman collection: https://documenter.getpostman.com/view/26591347/2sB3WquL8o
 
 ### Test Case Link: 🛅
-Visit my test cases: 
+Visit my test cases: https://docs.google.com/spreadsheets/d/1KuoCpzIQGSguShn5jLn8yUCcN04IYd5M/edit?usp=sharing&ouid=100599092190826770809&rtpof=true&sd=true
 ### Allure Report screenshot: 📸
 
 <img width="1918" height="922" alt="image" src="https://github.com/user-attachments/assets/d11a209d-8cfc-446b-b303-22c11e1a677e" />
